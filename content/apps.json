@@ -167,5 +167,37 @@
         }
       }
     }
+  },
+  {
+    "id": "com.vnluckystudio.pigisland.prototype",
+    "name": "Pig Island",
+    "platform": "iOS",
+    "summary": "Explore an island as a pig, meet a herd, swim, roll in mud, rest and collect fruit.",
+    "support_email": "vn.lucky.studio@gmail.com",
+    "privacy": {
+      "updated": "2026-12-05",
+      "sections": [
+        [
+          "About this policy",
+          "Lucky Studio provides Pig Island. This policy describes information used by the game and when you contact us."
+        ],
+        [
+          "Information on your device",
+          "The game stores your character name, appearance, game points, preferences and other progress on your device. iOS may include app data in backups according to your device settings."
+        ],
+        [
+          "Online play and Apple sign-in",
+          "If you choose Sign in with Apple, the game uses your Apple account to restore your character across devices. When the service is available, Lucky Studio stores your character name, appearance and last saved in-game position. Your character name, appearance, actions and position can be visible to other players on the same island. Google processes network information, including your IP address, when providing services used by the game."
+        ],
+        [
+          "Support and choices",
+          "You can play offline without signing in. If you contact Lucky Studio, we receive your email address and the information you choose to send so we can respond. Character information stored by Lucky Studio remains until it is removed. Contact vn.lucky.studio@gmail.com with privacy questions or a request concerning your data. Deleting the app removes its local data from your device, subject to any backups managed by iOS."
+        ],
+        [
+          "Third-party services",
+          "Apple provides Sign in with Apple, and Google provides services used by the game. Their handling of information is governed by their respective privacy policies."
+        ]
+      ]
+    }
   }
 ]
